@@ -1,4 +1,5 @@
-#This code imports the saved model and tests it on a group of tests
+#This code imports the saved model (TNN2, for predicting rate coefficients) and tests it on a group of tests.
+#The test CSVs must contain three columns: timesteps, conversion and Mn.
 import os
 import pandas as pd
 import numpy as np
