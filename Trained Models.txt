@@ -1,0 +1,1 @@
+The trained models (TNN1 for predicting reaction profiles and TNN2 for predicting rate coefficients) exist on the link: https://doi.org/10.26180/35439301
