@@ -1,4 +1,5 @@
-#This code tests the TNN1 on a group of tests
+#This code tests the TNN1 for predicting reaction profiles on a group of tests
+#The test csv files must contain three columns: timesteps, kp (copied over all rows), kt (copied over all rows)
 import joblib
 import numpy as np
 import pandas as pd
